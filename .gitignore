@@ -1,0 +1,19 @@
+# Docker / env
+*.log
+.env
+.env.*
+
+# Node
+node/node_modules/
+**/node_modules/
+
+# Laravel
+laravel/vendor/
+laravel/storage/
+laravel/.env
+
+# MySQL (dados do container)
+mysql/
+
+# Outros comuns
+.DS_Store
